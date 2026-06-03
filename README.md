@@ -198,8 +198,8 @@ print(me.motto())
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-santhoshkalivarathan%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:santhoshkalivarathan@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Santhosh%20K-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/santhoshk)
-[![GitHub](https://img.shields.io/badge/GitHub-santhoshk-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/santhoshk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Santhosh%20K-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santhosh-k-2341aa331)
+[![GitHub](https://img.shields.io/badge/GitHub-santhoshk-181717?style=flat-square&logo=github&logoColor=white)]([https://github.com/santhoshk](https://github.com/Santhosh-226))
 [![Phone](https://img.shields.io/badge/Phone-%2B91%207502833715-25D366?style=flat-square&logo=whatsapp&logoColor=white)](tel:+917502833715)
 
 </div>
