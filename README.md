@@ -119,7 +119,7 @@ class SanthoshK:
 
 | Project | Stack | What it does | Demo |
 |:---|:---|:---|:---:|
-| **📚 AI Study Mentor** | AI · Web App · Vercel | Personal AI-powered study companion: upload documents, ask questions, generate quizzes and plan your study schedule | [![Live](https://img.shields.io/badge/▶%20Live%20Demo-Visit-success?style=for-the-badge&logo=vercel)](https://ai-study-mentor-647u.vercel.app/) |
+| **📚 AI Study Mentor** | AI · Web App · Vercel | Personal AI-powered study companion: upload documents, ask questions, generate quizzes and plan your study schedule | [![Live](https://img.shields.io/badge/▶%20Live%20Demo-Visit-success?style=for-the-badge&logo=vercel)]([https://ai-study-mentor-647u.vercel.app](https://ai-study-mentor-bice.vercel.app/)/) |
 | **💹 AI Stock Portfolio Advisor** | AI · Web App · Vercel | Intelligent stock portfolio analysis with AI-powered insights | [![Live](https://img.shields.io/badge/▶%20Live%20Demo-Visit-success?style=for-the-badge&logo=vercel)](https://ai-spa-sigma.vercel.app/) |
 
 </div>
